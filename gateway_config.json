@@ -1,0 +1,15 @@
+{
+  "id": "returnsrefundsgateway-ocpjdrki3t",
+  "gateway_id": "returnsrefundsgateway-ocpjdrki3t",
+  "gateway_url": "https://returnsrefundsgateway-ocpjdrki3t.gateway.bedrock-agentcore.us-west-2.amazonaws.com/mcp",
+  "gateway_arn": "arn:aws:bedrock-agentcore:us-west-2:636573842214:gateway/returnsrefundsgateway-ocpjdrki3t",
+  "name": "ReturnsRefundsGateway",
+  "region": "us-west-2",
+  "role_arn": "arn:aws:iam::636573842214:role/AgentCoreGatewayExecutionRole",
+  "client_id": "41ue3rba5733gcqsccdm6025qs",
+  "discovery_url": "https://cognito-idp.us-west-2.amazonaws.com/us-west-2_QaNawlVuX/.well-known/openid-configuration",
+  "target_id": "AXYKN9OHII",
+  "target_name": "OrderLookup",
+  "lambda_arn": "arn:aws:lambda:us-west-2:636573842214:function:OrderLookupFunction",
+  "tool_name": "lookup_order"
+}

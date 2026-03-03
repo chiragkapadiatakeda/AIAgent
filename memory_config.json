@@ -1,0 +1,31 @@
+{
+  "memory_id": "returns_refunds_memory-oX32OOH3yI",
+  "name": "returns_refunds_memory",
+  "region": "us-west-2",
+  "status": "ACTIVE",
+  "description": "Stores customer interactions, preferences, and return history",
+  "strategies": [
+    {
+      "strategyId": "preferences-z4Y05CEm72",
+      "name": "preferences",
+      "type": "USER_PREFERENCE",
+      "namespaces": ["app/{actorId}/preferences"],
+      "status": "ACTIVE"
+    },
+    {
+      "strategyId": "semantic-4RNiuwEvxR",
+      "name": "semantic",
+      "type": "SEMANTIC",
+      "namespaces": ["app/{actorId}/semantic"],
+      "status": "ACTIVE"
+    },
+    {
+      "strategyId": "summary-AuQJYZ4Q4B",
+      "name": "summary",
+      "type": "SUMMARIZATION",
+      "namespaces": ["app/{actorId}/{sessionId}/summary"],
+      "status": "ACTIVE"
+    }
+  ],
+  "created_at": "2026-03-02T17:09:44.973000+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "user_pool_id": "us-west-2_QaNawlVuX",
+  "domain_prefix": "returns-gateway-f929527a",
+  "client_id": "41ue3rba5733gcqsccdm6025qs",
+  "client_secret": "g9de97i6jluv86chmhgsthmvi0ofm4f0dlvi82keh50bt1mihfo",
+  "token_endpoint": "https://cognito-idp.us-west-2.amazonaws.com/us-west-2_QaNawlVuX/oauth2/token",
+  "discovery_url": "https://cognito-idp.us-west-2.amazonaws.com/us-west-2_QaNawlVuX/.well-known/openid-configuration",
+  "region": "us-west-2",
+  "resource_server_identifier": "returns-gateway-api",
+  "scopes": [
+    "returns-gateway-api/read",
+    "returns-gateway-api/write"
+  ]
+}

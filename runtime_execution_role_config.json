@@ -1,0 +1,8 @@
+{
+  "role_name": "AgentCoreRuntimeExecutionRole-1772480034",
+  "role_arn": "arn:aws:iam::636573842214:role/AgentCoreRuntimeExecutionRole-1772480034",
+  "policy_name": "AgentCoreRuntimePolicy-1772480034",
+  "policy_arn": "arn:aws:iam::636573842214:policy/AgentCoreRuntimePolicy-1772480034",
+  "region": "us-west-2",
+  "account_id": "636573842214"
+}

@@ -1,0 +1,20 @@
+# Core agent framework
+strands-agents
+strands-agents-tools
+
+# AgentCore integrations
+bedrock-agentcore
+bedrock-agentcore-starter-toolkit
+
+# AWS SDK
+boto3
+botocore
+
+# HTTP client for MCP gateway
+requests
+
+# YAML parsing for runtime config
+pyyaml
+
+# MCP protocol support
+mcp

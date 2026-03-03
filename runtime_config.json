@@ -1,0 +1,10 @@
+{
+  "agent_arn": "arn:aws:bedrock-agentcore:us-west-2:636573842214:runtime/returns_refunds_agent-yg475RGgBT",
+  "agent_name": "returns_refunds_agent",
+  "region": "us-west-2",
+  "memory_id": "returns_refunds_memory-oX32OOH3yI",
+  "gateway_url": "https://returnsrefundsgateway-ocpjdrki3t.gateway.bedrock-agentcore.us-west-2.amazonaws.com/mcp",
+  "knowledge_base_id": "B8EZWXPVKR",
+  "cognito_client_id": "41ue3rba5733gcqsccdm6025qs",
+  "cognito_discovery_url": "https://cognito-idp.us-west-2.amazonaws.com/us-west-2_QaNawlVuX/.well-known/openid-configuration"
+}

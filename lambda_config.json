@@ -1,0 +1,36 @@
+{
+  "function_name": "OrderLookupFunction",
+  "function_arn": "arn:aws:lambda:us-west-2:636573842214:function:OrderLookupFunction",
+  "lambda_role_arn": "arn:aws:iam::636573842214:role/OrderLookupLambdaRole",
+  "region": "us-west-2",
+  "tool_schema": {
+    "name": "lookup_order",
+    "description": "Look up order details by order ID. Returns order information including product name, purchase date, amount, and return eligibility. Use this to check order status before processing returns.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "order_id": {
+          "type": "string",
+          "description": "The order ID to lookup (e.g., ORD-001, ORD-002, ORD-003)"
+        }
+      },
+      "required": [
+        "order_id"
+      ]
+    }
+  },
+  "sample_orders": [
+    {
+      "order_id": "ORD-001",
+      "description": "Recent laptop (15 days old, eligible for return)"
+    },
+    {
+      "order_id": "ORD-002",
+      "description": "Old phone (45 days old, NOT eligible for return)"
+    },
+    {
+      "order_id": "ORD-003",
+      "description": "Defective tablet (10 days old, eligible for return)"
+    }
+  ]
+}
